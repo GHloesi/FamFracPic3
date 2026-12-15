@@ -236,6 +236,7 @@ function rub(e){
  for(let i=1;i<=steps;i++){let u=a+(x-a)*i/steps,v=b+(y-b)*i/steps;ctx.moveTo(u+r,v);ctx.arc(u,v,r,0,Math.PI*2)}
  ctx.clip();full();ctx.restore();previous=[x,y];dirty=true
 }
+    
 cv.onpointerdown=e=>{
  if(!e.isPrimary||view.maker!==my)return
  if(view.phase==='setup'&&$('mode').value==='zoom'){let [x,y]=point(e);focusX=x/cv.width;focusY=y/cv.height;prepare()}
